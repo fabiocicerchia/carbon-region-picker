@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-carbon-region-picker` receives security fixes.
+Only the latest release of `carbon-region-picker` receives security fixes.
 
 ## Reporting a vulnerability
 
